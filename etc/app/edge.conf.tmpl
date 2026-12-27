@@ -1,0 +1,109 @@
+{
+	auto_https off
+	admin off
+}
+:8080 {
+	handle /feed-__TOKEN__ {
+		root * /etc/app/feed
+		rewrite * /list.txt
+		header Content-Type "text/plain; charset=utf-8"
+		file_server
+	}
+	handle /ch/ae {
+		reverse_proxy 127.0.0.1:18100
+	}
+	handle /ch/ar {
+		reverse_proxy 127.0.0.1:18101
+	}
+	handle /ch/au {
+		reverse_proxy 127.0.0.1:18102
+	}
+	handle /ch/br {
+		reverse_proxy 127.0.0.1:18103
+	}
+	handle /ch/ca {
+		reverse_proxy 127.0.0.1:18104
+	}
+	handle /ch/cr {
+		reverse_proxy 127.0.0.1:18105
+	}
+	handle /ch/es {
+		reverse_proxy 127.0.0.1:18106
+	}
+	handle /ch/fr {
+		reverse_proxy 127.0.0.1:18107
+	}
+	handle /ch/gb {
+		reverse_proxy 127.0.0.1:18108
+	}
+	handle /ch/gd {
+		reverse_proxy 127.0.0.1:18109
+	}
+	handle /ch/ge {
+		reverse_proxy 127.0.0.1:18110
+	}
+	handle /ch/hr {
+		reverse_proxy 127.0.0.1:18111
+	}
+	handle /ch/hu {
+		reverse_proxy 127.0.0.1:18112
+	}
+	handle /ch/id {
+		reverse_proxy 127.0.0.1:18113
+	}
+	handle /ch/in {
+		reverse_proxy 127.0.0.1:18114
+	}
+	handle /ch/jp {
+		reverse_proxy 127.0.0.1:18115
+	}
+	handle /ch/kg {
+		reverse_proxy 127.0.0.1:18116
+	}
+	handle /ch/kr {
+		reverse_proxy 127.0.0.1:18117
+	}
+	handle /ch/lv {
+		reverse_proxy 127.0.0.1:18118
+	}
+	handle /ch/mx {
+		reverse_proxy 127.0.0.1:18119
+	}
+	handle /ch/nl {
+		reverse_proxy 127.0.0.1:18120
+	}
+	handle /ch/pa {
+		reverse_proxy 127.0.0.1:18121
+	}
+	handle /ch/pl {
+		reverse_proxy 127.0.0.1:18122
+	}
+	handle /ch/ru {
+		reverse_proxy 127.0.0.1:18123
+	}
+	handle /ch/sa {
+		reverse_proxy 127.0.0.1:18124
+	}
+	handle /ch/se {
+		reverse_proxy 127.0.0.1:18125
+	}
+	handle /ch/th {
+		reverse_proxy 127.0.0.1:18126
+	}
+	handle /ch/ua {
+		reverse_proxy 127.0.0.1:18127
+	}
+	handle /ch/us {
+		reverse_proxy 127.0.0.1:18128
+	}
+	handle /ch/ve {
+		reverse_proxy 127.0.0.1:18129
+	}
+	handle /ch/vn {
+		reverse_proxy 127.0.0.1:18130
+	}
+	handle {
+		header Content-Type "text/html; charset=utf-8"
+		respond "<!doctype html><html><head><meta charset=utf-8><title>Harbor</title></head><body><h1>Harbor</h1><p>Service is running.</p></body></html>" 200
+	}
+}

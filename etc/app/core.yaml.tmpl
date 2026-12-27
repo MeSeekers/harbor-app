@@ -1,0 +1,852 @@
+mode: rule
+log-level: warning
+ipv6: false
+external-controller: 127.0.0.1:19090
+dns:
+  enable: true
+  ipv6: false
+  nameserver:
+    - 1.1.1.1
+    - 8.8.8.8
+listeners:
+  - name: in-ae
+    type: vless
+    port: 18100
+    listen: 127.0.0.1
+    udp: true
+    allow-insecure: true
+    ws-path: "/ch/ae"
+    users:
+      - username: u
+        uuid: "__UUID__"
+  - name: in-ar
+    type: vless
+    port: 18101
+    listen: 127.0.0.1
+    udp: true
+    allow-insecure: true
+    ws-path: "/ch/ar"
+    users:
+      - username: u
+        uuid: "__UUID__"
+  - name: in-au
+    type: vless
+    port: 18102
+    listen: 127.0.0.1
+    udp: true
+    allow-insecure: true
+    ws-path: "/ch/au"
+    users:
+      - username: u
+        uuid: "__UUID__"
+  - name: in-br
+    type: vless
+    port: 18103
+    listen: 127.0.0.1
+    udp: true
+    allow-insecure: true
+    ws-path: "/ch/br"
+    users:
+      - username: u
+        uuid: "__UUID__"
+  - name: in-ca
+    type: vless
+    port: 18104
+    listen: 127.0.0.1
+    udp: true
+    allow-insecure: true
+    ws-path: "/ch/ca"
+    users:
+      - username: u
+        uuid: "__UUID__"
+  - name: in-cr
+    type: vless
+    port: 18105
+    listen: 127.0.0.1
+    udp: true
+    allow-insecure: true
+    ws-path: "/ch/cr"
+    users:
+      - username: u
+        uuid: "__UUID__"
+  - name: in-es
+    type: vless
+    port: 18106
+    listen: 127.0.0.1
+    udp: true
+    allow-insecure: true
+    ws-path: "/ch/es"
+    users:
+      - username: u
+        uuid: "__UUID__"
+  - name: in-fr
+    type: vless
+    port: 18107
+    listen: 127.0.0.1
+    udp: true
+    allow-insecure: true
+    ws-path: "/ch/fr"
+    users:
+      - username: u
+        uuid: "__UUID__"
+  - name: in-gb
+    type: vless
+    port: 18108
+    listen: 127.0.0.1
+    udp: true
+    allow-insecure: true
+    ws-path: "/ch/gb"
+    users:
+      - username: u
+        uuid: "__UUID__"
+  - name: in-gd
+    type: vless
+    port: 18109
+    listen: 127.0.0.1
+    udp: true
+    allow-insecure: true
+    ws-path: "/ch/gd"
+    users:
+      - username: u
+        uuid: "__UUID__"
+  - name: in-ge
+    type: vless
+    port: 18110
+    listen: 127.0.0.1
+    udp: true
+    allow-insecure: true
+    ws-path: "/ch/ge"
+    users:
+      - username: u
+        uuid: "__UUID__"
+  - name: in-hr
+    type: vless
+    port: 18111
+    listen: 127.0.0.1
+    udp: true
+    allow-insecure: true
+    ws-path: "/ch/hr"
+    users:
+      - username: u
+        uuid: "__UUID__"
+  - name: in-hu
+    type: vless
+    port: 18112
+    listen: 127.0.0.1
+    udp: true
+    allow-insecure: true
+    ws-path: "/ch/hu"
+    users:
+      - username: u
+        uuid: "__UUID__"
+  - name: in-id
+    type: vless
+    port: 18113
+    listen: 127.0.0.1
+    udp: true
+    allow-insecure: true
+    ws-path: "/ch/id"
+    users:
+      - username: u
+        uuid: "__UUID__"
+  - name: in-in
+    type: vless
+    port: 18114
+    listen: 127.0.0.1
+    udp: true
+    allow-insecure: true
+    ws-path: "/ch/in"
+    users:
+      - username: u
+        uuid: "__UUID__"
+  - name: in-jp
+    type: vless
+    port: 18115
+    listen: 127.0.0.1
+    udp: true
+    allow-insecure: true
+    ws-path: "/ch/jp"
+    users:
+      - username: u
+        uuid: "__UUID__"
+  - name: in-kg
+    type: vless
+    port: 18116
+    listen: 127.0.0.1
+    udp: true
+    allow-insecure: true
+    ws-path: "/ch/kg"
+    users:
+      - username: u
+        uuid: "__UUID__"
+  - name: in-kr
+    type: vless
+    port: 18117
+    listen: 127.0.0.1
+    udp: true
+    allow-insecure: true
+    ws-path: "/ch/kr"
+    users:
+      - username: u
+        uuid: "__UUID__"
+  - name: in-lv
+    type: vless
+    port: 18118
+    listen: 127.0.0.1
+    udp: true
+    allow-insecure: true
+    ws-path: "/ch/lv"
+    users:
+      - username: u
+        uuid: "__UUID__"
+  - name: in-mx
+    type: vless
+    port: 18119
+    listen: 127.0.0.1
+    udp: true
+    allow-insecure: true
+    ws-path: "/ch/mx"
+    users:
+      - username: u
+        uuid: "__UUID__"
+  - name: in-nl
+    type: vless
+    port: 18120
+    listen: 127.0.0.1
+    udp: true
+    allow-insecure: true
+    ws-path: "/ch/nl"
+    users:
+      - username: u
+        uuid: "__UUID__"
+  - name: in-pa
+    type: vless
+    port: 18121
+    listen: 127.0.0.1
+    udp: true
+    allow-insecure: true
+    ws-path: "/ch/pa"
+    users:
+      - username: u
+        uuid: "__UUID__"
+  - name: in-pl
+    type: vless
+    port: 18122
+    listen: 127.0.0.1
+    udp: true
+    allow-insecure: true
+    ws-path: "/ch/pl"
+    users:
+      - username: u
+        uuid: "__UUID__"
+  - name: in-ru
+    type: vless
+    port: 18123
+    listen: 127.0.0.1
+    udp: true
+    allow-insecure: true
+    ws-path: "/ch/ru"
+    users:
+      - username: u
+        uuid: "__UUID__"
+  - name: in-sa
+    type: vless
+    port: 18124
+    listen: 127.0.0.1
+    udp: true
+    allow-insecure: true
+    ws-path: "/ch/sa"
+    users:
+      - username: u
+        uuid: "__UUID__"
+  - name: in-se
+    type: vless
+    port: 18125
+    listen: 127.0.0.1
+    udp: true
+    allow-insecure: true
+    ws-path: "/ch/se"
+    users:
+      - username: u
+        uuid: "__UUID__"
+  - name: in-th
+    type: vless
+    port: 18126
+    listen: 127.0.0.1
+    udp: true
+    allow-insecure: true
+    ws-path: "/ch/th"
+    users:
+      - username: u
+        uuid: "__UUID__"
+  - name: in-ua
+    type: vless
+    port: 18127
+    listen: 127.0.0.1
+    udp: true
+    allow-insecure: true
+    ws-path: "/ch/ua"
+    users:
+      - username: u
+        uuid: "__UUID__"
+  - name: in-us
+    type: vless
+    port: 18128
+    listen: 127.0.0.1
+    udp: true
+    allow-insecure: true
+    ws-path: "/ch/us"
+    users:
+      - username: u
+        uuid: "__UUID__"
+  - name: in-ve
+    type: vless
+    port: 18129
+    listen: 127.0.0.1
+    udp: true
+    allow-insecure: true
+    ws-path: "/ch/ve"
+    users:
+      - username: u
+        uuid: "__UUID__"
+  - name: in-vn
+    type: vless
+    port: 18130
+    listen: 127.0.0.1
+    udp: true
+    allow-insecure: true
+    ws-path: "/ch/vn"
+    users:
+      - username: u
+        uuid: "__UUID__"
+proxy-providers:
+  ae:
+    type: file
+    path: /tmp/lists/ae.yaml
+    health-check:
+      enable: true
+      url: http://www.gstatic.com/generate_204
+      interval: 30
+      timeout: 8000
+      lazy: false
+  ar:
+    type: file
+    path: /tmp/lists/ar.yaml
+    health-check:
+      enable: true
+      url: http://www.gstatic.com/generate_204
+      interval: 30
+      timeout: 8000
+      lazy: false
+  au:
+    type: file
+    path: /tmp/lists/au.yaml
+    health-check:
+      enable: true
+      url: http://www.gstatic.com/generate_204
+      interval: 30
+      timeout: 8000
+      lazy: false
+  br:
+    type: file
+    path: /tmp/lists/br.yaml
+    health-check:
+      enable: true
+      url: http://www.gstatic.com/generate_204
+      interval: 30
+      timeout: 8000
+      lazy: false
+  ca:
+    type: file
+    path: /tmp/lists/ca.yaml
+    health-check:
+      enable: true
+      url: http://www.gstatic.com/generate_204
+      interval: 30
+      timeout: 8000
+      lazy: false
+  cr:
+    type: file
+    path: /tmp/lists/cr.yaml
+    health-check:
+      enable: true
+      url: http://www.gstatic.com/generate_204
+      interval: 30
+      timeout: 8000
+      lazy: false
+  es:
+    type: file
+    path: /tmp/lists/es.yaml
+    health-check:
+      enable: true
+      url: http://www.gstatic.com/generate_204
+      interval: 30
+      timeout: 8000
+      lazy: false
+  fr:
+    type: file
+    path: /tmp/lists/fr.yaml
+    health-check:
+      enable: true
+      url: http://www.gstatic.com/generate_204
+      interval: 30
+      timeout: 8000
+      lazy: false
+  gb:
+    type: file
+    path: /tmp/lists/gb.yaml
+    health-check:
+      enable: true
+      url: http://www.gstatic.com/generate_204
+      interval: 30
+      timeout: 8000
+      lazy: false
+  gd:
+    type: file
+    path: /tmp/lists/gd.yaml
+    health-check:
+      enable: true
+      url: http://www.gstatic.com/generate_204
+      interval: 30
+      timeout: 8000
+      lazy: false
+  ge:
+    type: file
+    path: /tmp/lists/ge.yaml
+    health-check:
+      enable: true
+      url: http://www.gstatic.com/generate_204
+      interval: 30
+      timeout: 8000
+      lazy: false
+  hr:
+    type: file
+    path: /tmp/lists/hr.yaml
+    health-check:
+      enable: true
+      url: http://www.gstatic.com/generate_204
+      interval: 30
+      timeout: 8000
+      lazy: false
+  hu:
+    type: file
+    path: /tmp/lists/hu.yaml
+    health-check:
+      enable: true
+      url: http://www.gstatic.com/generate_204
+      interval: 30
+      timeout: 8000
+      lazy: false
+  id:
+    type: file
+    path: /tmp/lists/id.yaml
+    health-check:
+      enable: true
+      url: http://www.gstatic.com/generate_204
+      interval: 30
+      timeout: 8000
+      lazy: false
+  in:
+    type: file
+    path: /tmp/lists/in.yaml
+    health-check:
+      enable: true
+      url: http://www.gstatic.com/generate_204
+      interval: 30
+      timeout: 8000
+      lazy: false
+  jp:
+    type: file
+    path: /tmp/lists/jp.yaml
+    health-check:
+      enable: true
+      url: http://www.gstatic.com/generate_204
+      interval: 30
+      timeout: 8000
+      lazy: false
+  kg:
+    type: file
+    path: /tmp/lists/kg.yaml
+    health-check:
+      enable: true
+      url: http://www.gstatic.com/generate_204
+      interval: 30
+      timeout: 8000
+      lazy: false
+  kr:
+    type: file
+    path: /tmp/lists/kr.yaml
+    health-check:
+      enable: true
+      url: http://www.gstatic.com/generate_204
+      interval: 30
+      timeout: 8000
+      lazy: false
+  lv:
+    type: file
+    path: /tmp/lists/lv.yaml
+    health-check:
+      enable: true
+      url: http://www.gstatic.com/generate_204
+      interval: 30
+      timeout: 8000
+      lazy: false
+  mx:
+    type: file
+    path: /tmp/lists/mx.yaml
+    health-check:
+      enable: true
+      url: http://www.gstatic.com/generate_204
+      interval: 30
+      timeout: 8000
+      lazy: false
+  nl:
+    type: file
+    path: /tmp/lists/nl.yaml
+    health-check:
+      enable: true
+      url: http://www.gstatic.com/generate_204
+      interval: 30
+      timeout: 8000
+      lazy: false
+  pa:
+    type: file
+    path: /tmp/lists/pa.yaml
+    health-check:
+      enable: true
+      url: http://www.gstatic.com/generate_204
+      interval: 30
+      timeout: 8000
+      lazy: false
+  pl:
+    type: file
+    path: /tmp/lists/pl.yaml
+    health-check:
+      enable: true
+      url: http://www.gstatic.com/generate_204
+      interval: 30
+      timeout: 8000
+      lazy: false
+  ru:
+    type: file
+    path: /tmp/lists/ru.yaml
+    health-check:
+      enable: true
+      url: http://www.gstatic.com/generate_204
+      interval: 30
+      timeout: 8000
+      lazy: false
+  sa:
+    type: file
+    path: /tmp/lists/sa.yaml
+    health-check:
+      enable: true
+      url: http://www.gstatic.com/generate_204
+      interval: 30
+      timeout: 8000
+      lazy: false
+  se:
+    type: file
+    path: /tmp/lists/se.yaml
+    health-check:
+      enable: true
+      url: http://www.gstatic.com/generate_204
+      interval: 30
+      timeout: 8000
+      lazy: false
+  th:
+    type: file
+    path: /tmp/lists/th.yaml
+    health-check:
+      enable: true
+      url: http://www.gstatic.com/generate_204
+      interval: 30
+      timeout: 8000
+      lazy: false
+  ua:
+    type: file
+    path: /tmp/lists/ua.yaml
+    health-check:
+      enable: true
+      url: http://www.gstatic.com/generate_204
+      interval: 30
+      timeout: 8000
+      lazy: false
+  us:
+    type: file
+    path: /tmp/lists/us.yaml
+    health-check:
+      enable: true
+      url: http://www.gstatic.com/generate_204
+      interval: 30
+      timeout: 8000
+      lazy: false
+  ve:
+    type: file
+    path: /tmp/lists/ve.yaml
+    health-check:
+      enable: true
+      url: http://www.gstatic.com/generate_204
+      interval: 30
+      timeout: 8000
+      lazy: false
+  vn:
+    type: file
+    path: /tmp/lists/vn.yaml
+    health-check:
+      enable: true
+      url: http://www.gstatic.com/generate_204
+      interval: 30
+      timeout: 8000
+      lazy: false
+proxy-groups:
+  - name: HOME-AE
+    type: fallback
+    use:
+      - ae
+    url: "http://www.gstatic.com/generate_204"
+    interval: 30
+    lazy: false
+  - name: HOME-AR
+    type: fallback
+    use:
+      - ar
+    url: "http://www.gstatic.com/generate_204"
+    interval: 30
+    lazy: false
+  - name: HOME-AU
+    type: fallback
+    use:
+      - au
+    url: "http://www.gstatic.com/generate_204"
+    interval: 30
+    lazy: false
+  - name: HOME-BR
+    type: fallback
+    use:
+      - br
+    url: "http://www.gstatic.com/generate_204"
+    interval: 30
+    lazy: false
+  - name: HOME-CA
+    type: fallback
+    use:
+      - ca
+    url: "http://www.gstatic.com/generate_204"
+    interval: 30
+    lazy: false
+  - name: HOME-CR
+    type: fallback
+    use:
+      - cr
+    url: "http://www.gstatic.com/generate_204"
+    interval: 30
+    lazy: false
+  - name: HOME-ES
+    type: fallback
+    use:
+      - es
+    url: "http://www.gstatic.com/generate_204"
+    interval: 30
+    lazy: false
+  - name: HOME-FR
+    type: fallback
+    use:
+      - fr
+    url: "http://www.gstatic.com/generate_204"
+    interval: 30
+    lazy: false
+  - name: HOME-GB
+    type: fallback
+    use:
+      - gb
+    url: "http://www.gstatic.com/generate_204"
+    interval: 30
+    lazy: false
+  - name: HOME-GD
+    type: fallback
+    use:
+      - gd
+    url: "http://www.gstatic.com/generate_204"
+    interval: 30
+    lazy: false
+  - name: HOME-GE
+    type: fallback
+    use:
+      - ge
+    url: "http://www.gstatic.com/generate_204"
+    interval: 30
+    lazy: false
+  - name: HOME-HR
+    type: fallback
+    use:
+      - hr
+    url: "http://www.gstatic.com/generate_204"
+    interval: 30
+    lazy: false
+  - name: HOME-HU
+    type: fallback
+    use:
+      - hu
+    url: "http://www.gstatic.com/generate_204"
+    interval: 30
+    lazy: false
+  - name: HOME-ID
+    type: fallback
+    use:
+      - id
+    url: "http://www.gstatic.com/generate_204"
+    interval: 30
+    lazy: false
+  - name: HOME-IN
+    type: fallback
+    use:
+      - in
+    url: "http://www.gstatic.com/generate_204"
+    interval: 30
+    lazy: false
+  - name: HOME-JP
+    type: fallback
+    use:
+      - jp
+    url: "http://www.gstatic.com/generate_204"
+    interval: 30
+    lazy: false
+  - name: HOME-KG
+    type: fallback
+    use:
+      - kg
+    url: "http://www.gstatic.com/generate_204"
+    interval: 30
+    lazy: false
+  - name: HOME-KR
+    type: fallback
+    use:
+      - kr
+    url: "http://www.gstatic.com/generate_204"
+    interval: 30
+    lazy: false
+  - name: HOME-LV
+    type: fallback
+    use:
+      - lv
+    url: "http://www.gstatic.com/generate_204"
+    interval: 30
+    lazy: false
+  - name: HOME-MX
+    type: fallback
+    use:
+      - mx
+    url: "http://www.gstatic.com/generate_204"
+    interval: 30
+    lazy: false
+  - name: HOME-NL
+    type: fallback
+    use:
+      - nl
+    url: "http://www.gstatic.com/generate_204"
+    interval: 30
+    lazy: false
+  - name: HOME-PA
+    type: fallback
+    use:
+      - pa
+    url: "http://www.gstatic.com/generate_204"
+    interval: 30
+    lazy: false
+  - name: HOME-PL
+    type: fallback
+    use:
+      - pl
+    url: "http://www.gstatic.com/generate_204"
+    interval: 30
+    lazy: false
+  - name: HOME-RU
+    type: fallback
+    use:
+      - ru
+    url: "http://www.gstatic.com/generate_204"
+    interval: 30
+    lazy: false
+  - name: HOME-SA
+    type: fallback
+    use:
+      - sa
+    url: "http://www.gstatic.com/generate_204"
+    interval: 30
+    lazy: false
+  - name: HOME-SE
+    type: fallback
+    use:
+      - se
+    url: "http://www.gstatic.com/generate_204"
+    interval: 30
+    lazy: false
+  - name: HOME-TH
+    type: fallback
+    use:
+      - th
+    url: "http://www.gstatic.com/generate_204"
+    interval: 30
+    lazy: false
+  - name: HOME-UA
+    type: fallback
+    use:
+      - ua
+    url: "http://www.gstatic.com/generate_204"
+    interval: 30
+    lazy: false
+  - name: HOME-US
+    type: fallback
+    use:
+      - us
+    url: "http://www.gstatic.com/generate_204"
+    interval: 30
+    lazy: false
+  - name: HOME-VE
+    type: fallback
+    use:
+      - ve
+    url: "http://www.gstatic.com/generate_204"
+    interval: 30
+    lazy: false
+  - name: HOME-VN
+    type: fallback
+    use:
+      - vn
+    url: "http://www.gstatic.com/generate_204"
+    interval: 30
+    lazy: false
+rules:
+  - IN-NAME,in-ae,HOME-AE
+  - IN-NAME,in-ar,HOME-AR
+  - IN-NAME,in-au,HOME-AU
+  - IN-NAME,in-br,HOME-BR
+  - IN-NAME,in-ca,HOME-CA
+  - IN-NAME,in-cr,HOME-CR
+  - IN-NAME,in-es,HOME-ES
+  - IN-NAME,in-fr,HOME-FR
+  - IN-NAME,in-gb,HOME-GB
+  - IN-NAME,in-gd,HOME-GD
+  - IN-NAME,in-ge,HOME-GE
+  - IN-NAME,in-hr,HOME-HR
+  - IN-NAME,in-hu,HOME-HU
+  - IN-NAME,in-id,HOME-ID
+  - IN-NAME,in-in,HOME-IN
+  - IN-NAME,in-jp,HOME-JP
+  - IN-NAME,in-kg,HOME-KG
+  - IN-NAME,in-kr,HOME-KR
+  - IN-NAME,in-lv,HOME-LV
+  - IN-NAME,in-mx,HOME-MX
+  - IN-NAME,in-nl,HOME-NL
+  - IN-NAME,in-pa,HOME-PA
+  - IN-NAME,in-pl,HOME-PL
+  - IN-NAME,in-ru,HOME-RU
+  - IN-NAME,in-sa,HOME-SA
+  - IN-NAME,in-se,HOME-SE
+  - IN-NAME,in-th,HOME-TH
+  - IN-NAME,in-ua,HOME-UA
+  - IN-NAME,in-us,HOME-US
+  - IN-NAME,in-ve,HOME-VE
+  - IN-NAME,in-vn,HOME-VN
+  - MATCH,DIRECT
