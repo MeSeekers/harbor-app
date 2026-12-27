@@ -12,4 +12,5 @@ python3 /usr/local/bin/make_feed.py --domain "$APP_DOMAIN" --uuid "$APP_UUID" \
   --out /etc/app/feed/list.txt
 GOMEMLIMIT=280MiB /usr/local/bin/core -d /tmp -f /etc/app/core.yaml &
 GOMEMLIMIT=48MiB /usr/local/bin/refresh &
+python3 /usr/local/bin/probe.py &
 exec env GOMEMLIMIT=64MiB /usr/local/bin/edge run --config /etc/app/edge.conf --adapter caddyfile
