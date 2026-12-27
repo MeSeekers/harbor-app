@@ -1,6 +1,5 @@
 import asyncio,os,uuid,json
-from websockets.asyncio.client import connect
-from websockets.asyncio.server import serve
+from websockets.client import connect
 UUID=uuid.UUID(os.environ['APP_UUID']).bytes
 async def probe(cc):
     async with connect(f'ws://127.0.0.1:{os.environ.get("PORT","10000")}/ch/{cc}',max_size=None) as ws:
