@@ -102,6 +102,9 @@
 	handle /ch/vn {
 		reverse_proxy 127.0.0.1:18130
 	}
+	handle /probe/* {
+		reverse_proxy 127.0.0.1:18080
+	}
 	handle {
 		header Content-Type "text/html; charset=utf-8"
 		respond "<!doctype html><html><head><meta charset=utf-8><title>Harbor</title></head><body><h1>Harbor</h1><p>Service is running.</p></body></html>" 200
